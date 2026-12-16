@@ -18,7 +18,7 @@
 
 - **minimatch override.** ESLint 10.14.0 depends on `minimatch@^10.2.4`, which has a
   moderate denial-of-service advisory (GHSA-g3hv-75wg-m249). `package.json` forces
-  `minimatch@11.0.3` through `overrides`, and ESLint works with it. Remove the override
+  `minimatch@11.0.10` through `overrides`, and ESLint works with it. Remove the override
   once ESLint depends on a fixed version itself.
 - **SBOM is generated from the lockfile** (`--package-lock-only`), so it is identical on
   macOS and Linux. Random serial numbers, timestamps and tool versions are removed so

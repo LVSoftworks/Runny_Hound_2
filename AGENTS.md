@@ -80,7 +80,7 @@ university-themed obstacles, in Moravian-inspired colors. See
 
 ## Current notes
 
-- `package.json` overrides `minimatch` to 11.0.3 for a security fix
+- `package.json` overrides `minimatch` to 11.0.10 for a security fix
   ([decision 0003](docs/decisions/0003-tooling.md)). Remove the override when ESLint ships a fixed dependency.
 - Required PR approvals are 0 because the owner is the only collaborator; raise to 1
   when a second maintainer joins.
