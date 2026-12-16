@@ -15,7 +15,7 @@ test("the README links to both playable versions and to Runny Hound 1's source",
   for (const url of [
     "https://lvsoftworks.com/demos/runny_hound_1",
     "https://lvsoftworks.com/demos/runny_hound_2",
-    "https://github.com/msarro/Runny_Hound_1",
+    "https://github.com/LVSoftworks/Runny_Hound_1",
   ]) {
     assert.ok(readme.includes(url), url);
   }

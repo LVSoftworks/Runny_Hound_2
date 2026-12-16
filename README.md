@@ -30,7 +30,7 @@ match Runny Hound 1 ([decision 0006](docs/decisions/0006-parity-with-runny-hound
   [lvsoftworks.com/demos/runny_hound_2](https://lvsoftworks.com/demos/runny_hound_2)
 - **Runny Hound 1**, the earlier version of the same game:
   [play it](https://lvsoftworks.com/demos/runny_hound_1) ·
-  [source](https://github.com/msarro/Runny_Hound_1)
+  [source](https://github.com/LVSoftworks/Runny_Hound_1)
 
 The prompt that started this version is in [The Prompt](#the-prompt) below.
 
@@ -139,12 +139,12 @@ be created from a template in a separate guidelines repository. That repository 
 available, so the request was withdrawn and re-sent as above; nothing else changed.
 
 Later requests in the same session built the game
-([#6](https://github.com/msarro/Runny_Hound_2/issues/6)), added the music
-([#8](https://github.com/msarro/Runny_Hound_2/issues/8)), a plain-language wiki error
-([#10](https://github.com/msarro/Runny_Hound_2/issues/10)), the project license
-([#12](https://github.com/msarro/Runny_Hound_2/issues/12)) and parity with Runny Hound 1
-([#14](https://github.com/msarro/Runny_Hound_2/issues/14),
-[#16](https://github.com/msarro/Runny_Hound_2/issues/16)). The prompt itself grew into
+([#6](https://github.com/LVSoftworks/Runny_Hound_2/issues/6)), added the music
+([#8](https://github.com/LVSoftworks/Runny_Hound_2/issues/8)), a plain-language wiki error
+([#10](https://github.com/LVSoftworks/Runny_Hound_2/issues/10)), the project license
+([#12](https://github.com/LVSoftworks/Runny_Hound_2/issues/12)) and parity with Runny Hound 1
+([#14](https://github.com/LVSoftworks/Runny_Hound_2/issues/14),
+[#16](https://github.com/LVSoftworks/Runny_Hound_2/issues/16)). The prompt itself grew into
 [AI Repo Setup Prompt](https://github.com/msarro/AI_Repo_Setup_Prompt), a general version
 anyone can copy.
 
@@ -169,5 +169,5 @@ What the license does **not** cover:
 
 - Players: the in-game **Help** dialog.
 - Maintainers: [docs/](docs/index.md), published to the
-  [wiki](https://github.com/msarro/Runny_Hound_2/wiki) on every merge to `main`.
+  [wiki](https://github.com/LVSoftworks/Runny_Hound_2/wiki) on every merge to `main`.
   Start with the [architecture](docs/architecture.md).

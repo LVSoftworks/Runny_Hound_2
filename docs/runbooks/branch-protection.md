@@ -17,5 +17,5 @@ Repository settings: squash merging only; branches are deleted after merge.
 To re-apply from the command line (owner only):
 
 ```sh
-gh api repos/msarro/Runny_Hound_2/branches/main/protection
+gh api repos/LVSoftworks/Runny_Hound_2/branches/main/protection
 ```
