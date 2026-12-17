@@ -1,0 +1,20 @@
+# Routine updates, once a month, one pull request per group.
+# npm pull requests fail the sbom check until sbom.cdx.json is regenerated:
+# see docs/runbooks/dependencies.md.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      npm-tools:
+        patterns: ["*"]
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ["*"]
